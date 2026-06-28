@@ -1,5 +1,7 @@
 # ローカルスプライトシート置き場
 
+[English](README.en.md)
+
 このフォルダは、画像生成AIで作ったスプライトシートを一時的に置いて、`build_faces_from_sprite_sheet/split_firmware_sheet.py` や `build_faces.py` に渡すためのローカル入力置き場です。
 
 生成済み画像はGitHubに上げない方針なので、このフォルダ配下の実画像や動画は `.gitignore` で無視します。管理するのはフォルダ構成とこのREADMEだけです。
